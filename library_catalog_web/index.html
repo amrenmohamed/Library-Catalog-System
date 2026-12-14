@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Library Catalog</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Library Catalog</h1><p>Save books and search your small library.</p>
+<form id="bookForm">
+<label>Book title<input id="title" required maxlength="80"></label>
+<label>Author<input id="author" required maxlength="60"></label>
+<label>Category<input id="category" required maxlength="40"></label>
+<button>Add Book</button></form>
+<label class="search">Search books<input id="search" placeholder="Search title, author or category"></label>
+<div id="books" class="books"></div><p id="message" role="status"></p>
+<p class="note">Books are saved in this browser using localStorage.</p></main><script src="script.js"></script></body></html>
